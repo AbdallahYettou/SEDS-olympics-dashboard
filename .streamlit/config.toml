@@ -1,0 +1,24 @@
+[theme]
+# Base theme: "light" or "dark" - users can toggle in Streamlit settings menu
+base = "light"
+
+# Primary color for interactive elements (Olympic Gold for better dark mode visibility)
+primaryColor = "#FFD700"
+
+# Background color  
+backgroundColor = "#FFFFFF"
+
+# Secondary background color (for sidebar, cards, etc)
+secondaryBackgroundColor = "#F5F5F5"
+
+# Text color with better contrast
+textColor = "#262730"
+
+# Font
+font = "sans serif"
+
+[server]
+headless = true
+enableCORS = false
+enableXsrfProtection = false
+

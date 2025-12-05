@@ -2,7 +2,7 @@
 
 **Paris 2024 Olympic Games Data Explorer**
 
-A comprehensive multi-page Streamlit dashboard visualizing data from the Paris 2024 Olympic Games. Built for the LA28 Volunteer Selection Challenge.
+A comprehensive multi-page Streamlit dashboard visualizing data from the Paris 2024 Olympic Games. Built for the LA28 Volunteer Selection Challenge you can access the deployed version here: [Streamlit Deploy Link](https://olympicsdashboar-edbb2f2awhaawd9r5u2q4y.streamlit.app/)
 
 ---
 
